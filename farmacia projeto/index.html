@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DarkCare | Farmácia do Outro Lado</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">
+            ✚ DARK<span>CARE</span>
+            <p>Farmácia para casos... especiais.</p>
+        </div>
+
+        <div class="controles">
+
+            <input type="search" id="pesquisa"
+                placeholder="Pesquisar medicamento...">
+
+            <select id="filtroCategoria">
+                <option value="Todos">Todas as categorias</option>
+            </select>
+
+            <div class="carrinho">
+                🛒 <span id="contadorCarrinho">0</span>
+
+                <button id="finalizarCompra">
+                    Finalizar compra
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner">
+
+        <div class="banner-conteudo">
+            <span class="aviso">✚ ATENDIMENTO ESPECIALIZADO ✚</span>
+
+            <h1>SEU PROBLEMA É NOSSA ESPECIALIDADE.</h1>
+
+            <p>
+                Tratamentos exclusivos para pessoas nada convencionais.
+            </p>
+
+            <span class="cruzes">✚ ✚ ✚</span>
+        </div>
+
+    </section>
+
+    <!-- CATÁLOGO -->
+    <main>
+
+        <h2>✚ CATÁLOGO DE TRATAMENTOS</h2>
+
+        <p class="subtitulo">
+            Escolha seu tratamento. Se tiver coragem.
+        </p>
+
+        <div id="mensagem"></div>
+
+        <section id="vitrine" class="vitrine">
+            <!-- Produtos inseridos pelo JavaScript -->
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>✚ DARKCARE ✚</p>
+
+        <p>
+            Não nos responsabilizamos por efeitos sobrenaturais.
+        </p>
+
+        <small>
+            © 2026 DarkCare - Uma farmácia nada convencional.
+        </small>
+
+    </footer>
+
+    <!-- MODAL DE COMPRA -->
+    <div id="modalCompra" class="modal">
+
+        <div class="modal-conteudo">
+
+            <button id="fecharModal" class="fechar">
+                ✖
+            </button>
+
+            <div class="palhaco">
+                <img src="imagens/Palhaco.png"
+                    alt="Palhaço assustador">
+            </div>
+
+            <h2>COMPRA CONCLUÍDA!</h2>
+
+            <p>Obrigado pela preferência!</p>
+
+            <p>Melhoras para o seu problema...</p>
+
+            <p>
+                Até a próxima compra. Volte sempre! 😈
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

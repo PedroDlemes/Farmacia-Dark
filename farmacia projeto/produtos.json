@@ -1,0 +1,92 @@
+
+[
+    {
+        "id": 1,
+        "nome": "Braço Zero",
+        "categoria": "Mutações",
+        "preco": 189.90,
+        "emEstoque": true,
+        "imagem": "imagens/BraçoZero.png"
+    },
+    {
+        "id": 2,
+        "nome": "Perna Fantasma",
+        "categoria": "Mutações",
+        "preco": 249.90,
+        "emEstoque": true,
+        "imagem": "imagens/PernaFantasma.png"
+    },
+    {
+        "id": 3,
+        "nome": "Demon Eyes",
+        "categoria": "Anomalias",
+        "preco": 319.90,
+        "emEstoque": true,
+        "imagem": "imagens/DemonEyes.png"
+    },
+    {
+        "id": 4,
+        "nome": "Despossessão 3000",
+        "categoria": "Sobrenatural",
+        "preco": 599.90,
+        "emEstoque": false,
+        "imagem": "imagens/Despossessao.png"
+    },
+    {
+        "id": 5,
+        "nome": "Riso Control",
+        "categoria": "Psicológicos",
+        "preco": 159.90,
+        "emEstoque": true,
+        "imagem": "imagens/RisoControl.png"
+    },
+    {
+        "id": 6,
+        "nome": "Silêncio Absoluto",
+        "categoria": "Psicológicos",
+        "preco": 99.90,
+        "emEstoque": true,
+        "imagem": "imagens/SilencioAbsoluto.png"
+    },
+    {
+        "id": 7,
+        "nome": "Anti-Mímico",
+        "categoria": "Sobrenatural",
+        "preco": 429.90,
+        "emEstoque": false,
+        "imagem": "imagens/AntiMimico.png"
+    },
+    {
+        "id": 8,
+        "nome": "TumorAway",
+        "categoria": "Anomalias",
+        "preco": 279.90,
+        "emEstoque": true,
+        "imagem": "imagens/TumorAway.png"
+    },
+    {
+        "id": 9,
+        "nome": "Costela Extra",
+        "categoria": "Mutações",
+        "preco": 279.90,
+        "emEstoque": true,
+        "imagem": "imagens/CostelaExtra.png"
+
+    },
+    {
+         "id": 10,
+        "nome": "Sono Sem Sonhos",
+        "categoria": "Psicológicos",
+        "preco": 279.90,
+        "emEstoque": true,
+        "imagem":"imagens/SonoSemSonhos.png"
+        
+
+    }
+    
+
+    
+    
+
+    
+]
